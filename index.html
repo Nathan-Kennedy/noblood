@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noblood — No blood, no heart.</title>
+<meta name="description" content="Noblood é um souls-like 2D sombrio em que o seu sangue é tudo: vida, fôlego, poder e moeda. Baixe a prévia gratuita para Windows.">
+<meta property="og:title" content="Noblood — No blood, no heart.">
+<meta property="og:description" content="Um souls-like 2D sombrio em que o seu sangue é tudo. Prévia gratuita para Windows.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a10">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#inicio">NO<span>BLOOD</span></a>
+  <nav>
+    <a href="#jogo">O jogo</a>
+    <a href="#galeria">Imagens</a>
+    <a href="#requisitos">Requisitos</a>
+    <a class="nav-baixar" href="#baixar">Baixar</a>
+  </nav>
+</header>
+
+<section id="inicio" class="heroi">
+  <div class="heroi-fundo" style="background-image:url(img/heroi.jpg)"></div>
+  <div class="heroi-veu"></div>
+  <canvas id="cinzas" aria-hidden="true"></canvas>
+  <div class="heroi-conteudo">
+    <h1><img src="img/logo.png" alt="Noblood — No heart" class="logo"></h1>
+    <p class="lema">Seu sangue é a única coisa que você tem.</p>
+    <a class="botao-baixar" data-download href="#baixar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+      <span><strong>Baixar para Windows</strong><small>Prévia gratuita · <span data-versao>v0.1.0</span> · 57 MB</small></span>
+    </a>
+    <p class="nota-heroi">Windows 10 e 11 (64 bits) · Teclado e mouse ou controle</p>
+  </div>
+  <a class="rolar" href="#jogo" aria-label="Rolar para baixo"><span></span></a>
+</section>
+
+<section id="jogo" class="secao intro">
+  <div class="largura">
+    <p class="sobretitulo">Prólogo</p>
+    <h2>Uma vingança paga em sangue</h2>
+    <p class="texto-grande">Cansado de guerras, o Votado só queria paz. Os cultistas o arrastaram até o altar, abriram suas veias e o deixaram para morrer no subsolo. Alguém, porém, não deixou que ele morresse. Agora ele sobe de volta, sem dizer uma palavra, guiado por uma voz que conhece a sua história melhor do que ele.</p>
+  </div>
+</section>
+
+<section class="secao pilares">
+  <div class="largura grade-pilares">
+    <article class="pilar">
+      <div class="gota"></div>
+      <h3>Uma barra só</h3>
+      <p>Vida, fôlego, poder e moeda são o mesmo sangue. Cada golpe pesado, cada esquiva e cada parry errado custam caro. Para ficar forte, você sangra. Para sobreviver, tem que tirar sangue dos outros.</p>
+    </article>
+    <article class="pilar">
+      <div class="gota"></div>
+      <h3>Nada é sorte</h3>
+      <p>Nada de roleta e nada de sorteio. Os inimigos, os itens e os segredos estão sempre no mesmo lugar. Se você venceu, foi porque aprendeu.</p>
+    </article>
+    <article class="pilar">
+      <div class="gota"></div>
+      <h3>Lâmina viva</h3>
+      <p>O sangue toma o aço. Com a lâmina cheia, cada arma solta o seu próprio golpe de sangue: estacas, lanças, anéis de lâminas. Malho, foice, mangual, agulha, punhal e pistolas.</p>
+    </article>
+    <article class="pilar">
+      <div class="gota"></div>
+      <h3>Junto, não sozinho <em class="selo">em teste</em></h3>
+      <p>Abra a sala com nome e senha e chame até três amigos para o seu mundo. Cada um leva o próprio equipamento, e os inimigos ficam mais fortes conforme o grupo cresce.</p>
+    </article>
+  </div>
+</section>
+
+<section class="secao destaque">
+  <div class="largura destaque-grade">
+    <figure class="destaque-img"><img src="img/sineiro.jpg" alt="Luta contra o Sineiro Cego" loading="lazy"></figure>
+    <div>
+      <p class="sobretitulo">Chefes</p>
+      <h2>O sino que guarda a saída</h2>
+      <p>Por que um sino no subsolo? Dizem que os sinos afastam demônios, mas este guardava a única passagem para o mundo lá fora. Leia cada golpe, aprenda o ritmo e apare na hora certa. O parry quebra a postura dos inimigos e abre caminho para a execução.</p>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="secao galeria">
+  <div class="largura">
+    <p class="sobretitulo">Imagens</p>
+    <h2>Pedra, ferro e sangue</h2>
+    <div class="grade-galeria">
+      <button class="foto grande" data-src="img/mirante.jpg"><img src="img/mirante.jpg" alt="Mirante das Cinzas" loading="lazy"><span>Mirante das Cinzas</span></button>
+      <button class="foto" data-src="img/irma.jpg"><img src="img/irma.jpg" alt="Irmã da Misericórdia" loading="lazy"><span>Irmã da Misericórdia</span></button>
+      <button class="foto" data-src="img/santuario.jpg"><img src="img/santuario.jpg" alt="Santuário do Voto" loading="lazy"><span>Santuário do Voto</span></button>
+      <button class="foto" data-src="img/forja.jpg"><img src="img/forja.jpg" alt="A forja" loading="lazy"><span>A forja</span></button>
+      <button class="foto" data-src="img/velas.jpg"><img src="img/velas.jpg" alt="Velas vermelhas" loading="lazy"><span>Segunda fase</span></button>
+      <button class="foto grande" data-src="img/coop.jpg"><img src="img/coop.jpg" alt="Dois jogadores na Arena" loading="lazy"><span>Cooperativo na Arena</span></button>
+      <button class="foto" data-src="img/torre.jpg"><img src="img/torre.jpg" alt="Campanário" loading="lazy"><span>Campanário</span></button>
+    </div>
+  </div>
+</section>
+
+<section id="baixar" class="secao baixar">
+  <div class="baixar-fundo" style="background-image:url(img/fundo_baixar.jpg)"></div>
+  <div class="largura baixar-caixa">
+    <img src="img/logo.png" alt="" class="logo-pequeno">
+    <h2>Baixe a prévia</h2>
+    <p>O começo da jornada do Votado. Gratuito, direto do instalador.</p>
+    <a class="botao-baixar" data-download href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+      <span><strong>Baixar para Windows</strong><small>Instalador · <span data-versao>v0.1.0</span> · 57 MB</small></span>
+    </a>
+    <ol class="passos">
+      <li><b>1</b><span>Abra o arquivo <code>Noblood-Setup-x64.exe</code> que você baixou.</span></li>
+      <li><b>2</b><span>Se o Windows mostrar "O Windows protegeu o computador", clique em <em>Mais informações</em> e depois em <em>Executar assim mesmo</em>. O aviso aparece porque o jogo ainda não tem assinatura digital.</span></li>
+      <li><b>3</b><span>A instalação não pede administrador e cria um atalho no menu Iniciar.</span></li>
+    </ol>
+    <p class="todas-versoes"><a href="https://github.com/Nathan-Kennedy/noblood/releases">Todas as versões</a></p>
+  </div>
+</section>
+
+<section id="requisitos" class="secao requisitos">
+  <div class="largura grade-req">
+    <div>
+      <p class="sobretitulo">Requisitos</p>
+      <h2>Roda leve</h2>
+      <p>Pixel art desenhado em tempo real, com luz e sombra na placa de vídeo.</p>
+    </div>
+    <dl>
+      <dt>Sistema</dt><dd>Windows 10 ou 11, 64 bits</dd>
+      <dt>Placa de vídeo</dt><dd>Qualquer uma com WebGL 2 (a maioria a partir de 2015)</dd>
+      <dt>Espaço</dt><dd>200 MB</dd>
+      <dt>Controles</dt><dd>Teclado e mouse ou controle de Xbox/PlayStation</dd>
+      <dt>Cooperativo</dt><dd>Internet, até 4 jogadores (em teste)</dd>
+      <dt>Idioma</dt><dd>Português</dd>
+    </dl>
+  </div>
+</section>
+
+<footer class="rodape">
+  <p class="rodape-lema">No blood, no heart.</p>
+  <p>Noblood © 2026 · Prévia em desenvolvimento.</p>
+</footer>
+
+<div class="visor" hidden><img alt=""><button aria-label="Fechar">×</button></div>
+
+<script src="site.js"></script>
+</body>
+</html>
